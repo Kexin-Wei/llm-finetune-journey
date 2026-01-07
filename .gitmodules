@@ -1,0 +1,6 @@
+[submodule "LLM-Engineers-Handbook"]
+	path = LLM-Engineers-Handbook
+	url = https://github.com/PacktPublishing/LLM-Engineers-Handbook.git
+[submodule "lmms-finetune"]
+	path = lmms-finetune
+	url = https://github.com/zjysteven/lmms-finetune.git
